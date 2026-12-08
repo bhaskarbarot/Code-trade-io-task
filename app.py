@@ -8,7 +8,7 @@ st.set_page_config(page_title="Meridian Policy Assistant")
 st.title("Meridian Policy Assistant")
 
 with st.sidebar:
-    role = st.selectbox("Role", ["employee", "manager", "hr"])   # I modify it as needed of  my roles 
+    role = st.selectbox("Role", ["employee", "manager", "hr"])
     as_of = st.date_input("Question date (as of)", value=date.today())
     region = st.selectbox("Region", ["", "INDIA", "EU"])
     user_id = st.text_input("User id (for balance / claims)", value="user-in-001")

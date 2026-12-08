@@ -79,3 +79,13 @@ from the user's own question, and expense writes need an explicit confirm flag.
 * No LLM judge: the checks are deterministic, so there is no judge to calibrate. Every failure gets a
   root cause from the trace (retrieval miss, ranking/citation, abstention decision, generation, language,
   leak).
+
+## Changes after building
+
+* The restricted-topic check first used only the top hybrid result. It missed obvious cases, so it now
+  fires if a hidden document is first in either BM25 or dense ranking. The dense side needs a minimum
+  similarity of 0.45 to avoid false refusals.
+* The idempotency key was first user + receipt + amount. It is now user + receipt, because FIN-008 says the
+  same receipt must never be submitted twice.
+* `llama-3.3-70b-versatile` was retired by Groq in August 2026. The default model is now
+  `openai/gpt-oss-120b`, set in `.env`.

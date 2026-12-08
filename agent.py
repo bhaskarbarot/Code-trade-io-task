@@ -391,5 +391,3 @@ def run_question(question, role="employee", as_of_date=None, user_id=None, regio
         "role": role,
         "trace": final.get("steps", []),
     }
-
-
