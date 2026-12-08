@@ -1,0 +1,2 @@
+# Finance FAQ — Travel Claims
+The old FAQ says domestic meal reimbursement is INR 1,200 per day. This FAQ was last reviewed in August 2025 and may not reflect later policy changes. Always check the current Expense Policy and signed circulars.

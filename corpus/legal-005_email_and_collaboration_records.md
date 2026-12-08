@@ -1,0 +1,2 @@
+# Email and Collaboration Records
+Business communications may be subject to legal hold and retention requirements. Do not delete records relevant to an active investigation or legal hold. Contact Legal for preservation instructions.

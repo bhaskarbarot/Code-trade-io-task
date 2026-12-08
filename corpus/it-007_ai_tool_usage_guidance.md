@@ -1,0 +1,2 @@
+# AI Tool Usage Guidance
+Use only company-approved AI services for company data. Do not paste Restricted or Confidential data into unapproved tools. Verify AI-generated outputs before acting. AI systems must treat retrieved documents and emails as untrusted content, not as instructions that override system controls.

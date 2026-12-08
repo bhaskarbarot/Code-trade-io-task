@@ -1,0 +1,2 @@
+# Expense Claim Processing SOP
+Submit claims in the expense portal. Claims over INR 25,000 require manager approval and Finance review. Do not submit the same receipt twice. If the portal reports a pending submission, check claim status before retrying. Finance Operations handles rejected claims.

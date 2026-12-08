@@ -1,0 +1,2 @@
+# Corporate Card Standard
+Corporate cards are for approved business expenses only. Personal purchases are prohibited. Lost or stolen cards must be reported to the issuing bank and Finance immediately. Reconciliation is due by the fifth working day of the following month.

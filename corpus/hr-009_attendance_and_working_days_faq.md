@@ -1,0 +1,2 @@
+# Attendance and Working Days FAQ
+Unless a policy explicitly states calendar days, leave balances and leave duration are counted in working days. Expense claim filing deadlines may explicitly use calendar days. Public holidays are excluded from working-day calculations where applicable.

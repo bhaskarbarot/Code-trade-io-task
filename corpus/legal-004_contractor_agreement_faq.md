@@ -1,0 +1,2 @@
+# Contractor Agreement FAQ
+Contractor benefits and time-off provisions are determined by the signed contract and statement of work. Do not assume employee benefits apply to contractors. Refer contractual interpretation questions to Legal Operations.

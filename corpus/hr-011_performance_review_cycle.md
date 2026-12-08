@@ -1,0 +1,2 @@
+# Performance Review Cycle
+The standard performance review cycle is annual. Employees should complete self-assessments by the dates announced by HR. Ratings are calibrated by managers and HR. Individual ratings are confidential and should not be shared broadly.

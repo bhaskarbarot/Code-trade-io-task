@@ -1,0 +1,2 @@
+# Policy Governance Standard
+Authority order for policy interpretation: (1) current approved policy, (2) signed circular or amendment that expressly changes a policy, (3) current departmental FAQ, (4) informal email or manager guidance. A later signed amendment applies from its stated effective date. If two sources of equal authority conflict and the conflict cannot be resolved, surface the conflict and refer to the policy owner.

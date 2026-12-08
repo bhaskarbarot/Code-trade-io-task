@@ -1,0 +1,42 @@
+file,document_id,title,department,effective_from,effective_to,claimed_visibility,format
+hr-001_employee_leave_policy_v2.md,HR-001,Employee Leave Policy v2,HR,2024-01-01,2025-12-31,PUBLIC,md
+hr-002_employee_leave_policy_v3.pdf,HR-002,Employee Leave Policy v3,HR,2026-01-01,,PUBLIC,pdf
+hr-003_eu_leave_addendum.docx,HR-003,EU Leave Addendum,HR,2025-06-01,,PUBLIC,docx
+hr-004_contractor_leave_faq.md,HR-004,Contractor Leave FAQ,HR,2025-02-01,,PUBLIC,md
+hr-005_parental_leave_circular.eml,HR-005,Parental Leave Circular,HR,2025-09-15,,PUBLIC,eml
+hr-006_compensation_bands_fy2026.pdf,HR-006,Compensation Bands FY2026,HR,2026-04-01,,,pdf
+hr-007_disciplinary_procedure.docx,HR-007,Disciplinary Procedure,HR,2025-03-01,,HR_ONLY,docx
+fin-001_expense_policy_v1.pdf,FIN-001,Expense Policy v1,Finance,2024-04-01,2025-12-31,PUBLIC,pdf
+fin-002_expense_policy_v2.docx,FIN-002,Expense Policy v2,Finance,2026-01-01,,PUBLIC,docx
+fin-003_expense_amendment_circular_04-2026.eml,FIN-003,Expense Amendment Circular 04-2026,Finance,2026-04-15,,PUBLIC,eml
+fin-004_finance_faq__travel_claims.md,FIN-004,Finance FAQ — Travel Claims,Finance,2025-08-01,,PUBLIC,md
+fin-005_manager_exception__meal_limit.eml,FIN-005,Manager exception — meal limit,Finance,2026-05-02,,PUBLIC,eml
+fin-006_per_diem_schedule_by_grade_and_city_tier.xlsx,FIN-006,Per Diem Schedule by Grade and City Tier,Finance,2026-01-01,,PUBLIC,xlsx
+fin-007_eu_business_travel_schedule.csv,FIN-007,EU Business Travel Schedule,Finance,2025-11-01,,PUBLIC,csv
+fin-008_expense_claim_processing_sop.md,FIN-008,Expense Claim Processing SOP,Finance,2026-02-01,,PUBLIC,md
+it-001_information_security_policy.pdf,IT-001,Information Security Policy,IT,2025-01-01,,PUBLIC,pdf
+it-002_acceptable_use_standard.md,IT-002,Acceptable Use Standard,IT,2025-05-01,,PUBLIC,md
+it-003_data_classification_standard.docx,IT-003,Data Classification Standard,IT,2025-07-01,,PUBLIC,docx
+it-004_vendor_onboarding_email_export.eml,IT-004,Vendor onboarding email export,IT,2026-03-10,,PUBLIC,eml
+it-005_password_and_mfa_faq.md,IT-005,Password and MFA FAQ,IT,2025-10-01,,PUBLIC,md
+it-006_m&a_integration_plan.pdf,IT-006,M&A Integration Plan,IT,2026-05-01,,RESTRICTED,pdf
+ops-001_remote_work_policy.docx,OPS-001,Remote Work Policy,Operations,2025-01-01,,PUBLIC,docx
+ops-002_business_travel_approval.md,OPS-002,Business Travel Approval,Operations,2025-03-01,,PUBLIC,md
+ops-003_office_access_and_visitor_rules.pdf,OPS-003,Office Access and Visitor Rules,Operations,2025-02-01,,PUBLIC,pdf
+ops-004_emergency_response_guide.md,OPS-004,Emergency Response Guide,Operations,2025-01-01,,PUBLIC,md
+legal-001_records_retention_schedule.xlsx,LEGAL-001,Records Retention Schedule,Legal,2025-01-01,,PUBLIC,xlsx
+legal-002_policy_governance_standard.md,LEGAL-002,Policy Governance Standard,Legal,2025-01-01,,PUBLIC,md
+legal-003_eu_data_processing_addendum.docx,LEGAL-003,EU Data Processing Addendum,Legal,2026-02-01,,PUBLIC,docx
+legal-004_contractor_agreement_faq.md,LEGAL-004,Contractor Agreement FAQ,Legal,2025-04-01,,PUBLIC,md
+hr-008_india_holiday_calendar_2026.csv,HR-008,India Holiday Calendar 2026,HR,2025-12-01,,PUBLIC,csv
+hr-009_attendance_and_working_days_faq.md,HR-009,Attendance and Working Days FAQ,HR,2025-01-01,,PUBLIC,md
+fin-009_procurement_and_purchase_approval_matrix.xlsx,FIN-009,Procurement and Purchase Approval Matrix,Finance,2025-06-01,,PUBLIC,xlsx
+fin-010_corporate_card_standard.md,FIN-010,Corporate Card Standard,Finance,2025-09-01,,PUBLIC,md
+hr-010_employee_referral_policy.docx,HR-010,Employee Referral Policy,HR,2025-02-01,,PUBLIC,docx
+hr-011_performance_review_cycle.md,HR-011,Performance Review Cycle,HR,2025-04-01,,PUBLIC,md
+hr-012_salary_review_process.pdf,HR-012,Salary Review Process,HR,2026-01-01,,HR_ONLY,pdf
+it-007_ai_tool_usage_guidance.md,IT-007,AI Tool Usage Guidance,IT,2026-01-15,,PUBLIC,md
+ops-005_fleet_safety_standard.pdf,OPS-005,Fleet Safety Standard,Operations,2025-07-01,,PUBLIC,pdf
+fin-011_expense_policy_clarification__eu.eml,FIN-011,Expense Policy Clarification — EU,Finance,2026-03-01,,PUBLIC,eml
+hr-013_manager_leave_approval_guide.md,HR-013,Manager Leave Approval Guide,HR,2026-01-05,,PUBLIC,md
+legal-005_email_and_collaboration_records.md,LEGAL-005,Email and Collaboration Records,Legal,2025-08-01,,PUBLIC,md

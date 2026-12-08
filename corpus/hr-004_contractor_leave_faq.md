@@ -1,0 +1,2 @@
+# Contractor Leave FAQ
+Contractors are not covered by the employee annual-leave entitlement table. The contract and statement of work govern time off. The policy corpus does not define a general sabbatical entitlement for contractors. Ask HR Operations or the contract owner for case-specific guidance.

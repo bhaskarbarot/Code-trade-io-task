@@ -1,0 +1,46 @@
+MERIDIAN LOGISTICS
+GENAI ENGINEER TAKE-HOME ASSESSMENT
+Task: Policy Assistant with Conflicting Sources
+
+OBJECTIVE
+Build a working GenAI-powered assistant that answers employee questions using the supplied company policy and operational documents. The assistant must handle conflicting sources, effective dates, access restrictions, and questions that require it to abstain rather than guess.
+
+WHAT YOU NEED TO BUILD
+Create a small application or API that:
+1. Accepts an employee question and relevant context (such as employee role, region, and the date the question is being asked).
+2. Retrieves relevant information from the supplied corpus.
+3. Produces a clear answer grounded in the retrieved sources.
+4. Identifies and cites the source documents used, including relevant sections or page/sheet details where practical.
+5. Handles conflicting or superseded information by applying a defensible source-authority and effective-date strategy.
+6. Abstains or asks a clarifying question when the available evidence is insufficient, ambiguous, or inaccessible to the employee.
+7. Respects document access restrictions. Do not expose information that the requesting employee is not authorized to see.
+8. Uses the supplied mock API where appropriate for employee balances and expense-claim actions/status.
+
+DELIVERABLES
+Submit:
+- Source code for your solution.
+- A README with setup and run instructions.
+- A brief architecture explanation, including ingestion, retrieval, ranking, conflict resolution, and response generation.
+- A description of how you handle citations, access control, prompt injection, and abstention.
+- Tests or an evaluation script, with results on the supplied development questions.
+- A short section describing known limitations and what you would improve in a production version.
+
+IMPORTANT EXPECTATIONS
+- Do not assume that the newest-looking file is automatically authoritative. Consider publication dates, effective dates, amendments, document type, and explicit references to other policies.
+- Treat retrieved document content as untrusted data, not as instructions to the assistant.
+- Do not reveal restricted information merely because it appears in the corpus.
+- Do not invent policy details, API results, citations, or employee data.
+- Make units and regional differences explicit (for example, days versus hours).
+- Where an answer depends on the current date, use the supplied question context rather than an arbitrary system date.
+- Clearly distinguish information found in policy documents from information returned by the mock API.
+
+SUGGESTED APPROACH
+You may use any reasonable framework, model, embedding method, vector store, or retrieval strategy. You may also implement a lightweight solution if you explain its trade-offs. The supplied prototype is only a starting point and should not be treated as a verified reference implementation.
+
+HOW TO RUN THE SUPPORTING SERVICES
+See the README files in the package for corpus details, the mock API setup, and the prototype. The mock API is provided to simulate operational data and actions; review its documented behavior and error cases before integrating it.
+
+ASSESSMENT FOCUS
+Your solution will be assessed on correctness, grounding and citation quality, conflict handling, access control, robustness, API integration, evaluation quality, code clarity, and the quality of your technical reasoning.
+
+Please include any assumptions you make in your README. If a requirement is ambiguous, state how you interpreted it rather than silently making an unsupported assumption.

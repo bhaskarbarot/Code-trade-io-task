@@ -1,0 +1,2 @@
+# Acceptable Use Standard
+Company devices are for business use with limited reasonable personal use. Do not install unapproved software. Do not upload company confidential information to public AI tools. Contact IT Service Desk for approved software exceptions.

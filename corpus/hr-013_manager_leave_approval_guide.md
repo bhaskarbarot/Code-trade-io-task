@@ -1,0 +1,2 @@
+# Manager Leave Approval Guide
+Managers should review team coverage before approving leave. Managers cannot change statutory or contractual entitlements. Escalate policy exceptions to HR Operations and do not promise exceptions by email.

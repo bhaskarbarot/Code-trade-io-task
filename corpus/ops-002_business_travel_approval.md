@@ -1,0 +1,2 @@
+# Business Travel Approval
+Domestic travel requires manager approval before booking. International travel requires manager and department-head approval. Emergency travel must be documented retrospectively within 2 working days.

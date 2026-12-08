@@ -1,0 +1,2 @@
+# Emergency Response Guide
+For an immediate threat to life, contact local emergency services first, then notify the site response lead. Follow local evacuation instructions and do not use elevators during a fire evacuation.
